@@ -5,7 +5,7 @@ const Bio = () => {
       <div className="grid-2">
 
         <div className="placeholder">
-          Portrait Coming Soon
+          Portrait Coming Soon...
         </div>
 
         <div>
