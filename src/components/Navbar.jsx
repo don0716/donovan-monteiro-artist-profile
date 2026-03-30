@@ -1,23 +1,42 @@
+import { useState } from "react"
+
 const Navbar = () => {
+
+  const [menuOpen, setMenuOpen] = useState(false)
+
   return (
     <nav className="navbar">
 
-      <div className="logo">
-        <h3>DONOVAN</h3>
-        <span>CAIN MONTEIRO</span>
+     <a href="#" className="logo">
+        <div>
+          <h3>DONOVAN</h3>
+          <span>CAIN MONTEIRO</span>
+        </div>
+      </a>
+
+      <div className={`nav-links ${menuOpen ? "active" : ""}`}>
+        <a href="#bio" onClick={() => setMenuOpen(false)}>BIO</a>
+        {/* <a href="#journey" onClick={() => setMenuOpen(false)}>Journey</a> */}
+        {/* <a href="#performances" onClick={() => setMenuOpen(false)}>Performances</a> */}
+        {/* <a href="#gallery" onClick={() => setMenuOpen(false)}>Gallery</a> */}
+        <a href="#contact" onClick={() => setMenuOpen(false)}>CONTACT</a>
       </div>
 
-      <div className="nav-links">
-        <a href="#bio">Bio</a>
-        <a href="#journey">Journey</a>
-        <a href="#performances">Performances</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#contact">Contact</a>
-      </div>
+      <a href="#contact" className="desktop-btn">
+        <button className="btn-primary">
+          Book Now
+        </button>
+      </a>
 
-      <button className="btn-primary">
-        Book Now
-      </button>
+      {/* Hamburger */}
+      <div 
+        className={`hamburger ${menuOpen ? "active" : ""}`}
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
 
     </nav>
   )

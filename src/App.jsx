@@ -13,9 +13,9 @@ function App() {
       <Navbar/>
       <Hero/>
       <Bio/>
-      <Journey/>
-      <Performances/>
-      <Gallery/>
+      {/* <Journey/> */}
+      {/* <Performances/> */}
+      {/* <Gallery/> */}
       <Contact/>
       <Footer/>
     </>

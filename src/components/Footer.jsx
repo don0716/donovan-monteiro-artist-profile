@@ -1,42 +1,26 @@
-import { 
-  FaInstagram, 
-  FaFacebookF, 
-  FaEnvelope, 
-  FaPhone 
-} from "react-icons/fa"
-
 const Footer = () => {
   return (
     <footer className="footer">
 
-<div className="footer-content">
+      <div className="footer-content">
 
-<div className="footer-left">
-<h3>DONOVAN CAIN MONTEIRO</h3>
+        <div className="footer-left">
+          <h3>DONOVAN CAIN MONTEIRO</h3>
 
-<p>
-Goa-based drummer. 10+ years of live performance experience.
-</p>
-</div>
+          <p>
+            Versatile Live and Session Drummer with 10+ years of 
+            live performance experience across concerts, festivals 
+            and studio sessions.
+          </p>
+        </div>
 
+      </div>
 
-<div className="footer-right">
+      <div className="footer-bottom">
+        © 2026 | Donovan Cain Monteiro | All Rights Reserved
+      </div>
 
-<a className="social">Instagram</a>
-<a className="social">Facebook</a>
-<a className="social">Email</a>
-<a className="social">Contact</a>
-
-</div>
-
-</div>
-
-
-<div className="footer-bottom">
-© 2026 Donovan Cain Monteiro
-</div>
-
-</footer>
+    </footer>
   )
 }
 
